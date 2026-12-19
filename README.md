@@ -12,6 +12,15 @@ NotchMon is a Cinnamon extension that puts Calendar, System, Media, Timer, and
 System Monitor modes inside one compact bubble at the top of the screen. Its
 optional Clipboard and Record bubbles are experimental and disabled by default.
 
+> [!WARNING]
+> **NotchMon is currently in early beta and is NOT recommended for daily use.**
+>
+> The current version has known critical rendering issues that may cause visual corruption, UI instability, and Cinnamon extension crashes.
+>
+> Some features may behave unexpectedly or fail entirely. Use it only for testing and development in a non-critical environment.
+>
+> **This project is under active development. Stability is not guaranteed.**
+
 ## Features
 
 - **Calendar:** embeds Cinnamon's calendar and its event list. The agenda is
