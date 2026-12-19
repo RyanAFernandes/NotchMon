@@ -1,0 +1,264 @@
+{
+  "layout1": {
+    "type": "layout",
+    "pages": [
+      "behavior",
+        "visuals",
+      "experimental"
+    ],
+    "behavior": {
+      "type": "page",
+      "title": "Behavior",
+      "sections": [
+        "basic-behavior",
+        "monitor-behavior",
+        "timer-behavior"
+      ]
+    },
+    "visuals": {
+      "type": "page",
+      "title": "Visuals",
+      "sections": [
+        "visual-basics"
+      ]
+    },
+    "basic-behavior": {
+      "type": "section",
+      "title": "Behavior",
+      "keys": [
+        "notch-visibility-behavior",
+        "notch-clock-enabled",
+        "notch-system-enabled",
+        "notch-media-enabled",
+        "notch-timer-enabled",
+        "notch-monitor-enabled",
+        "previous-shortcut",
+        "next-shortcut",
+        "expand-shortcut"
+      ]
+    },
+    "monitor-behavior": {
+      "type": "section",
+      "title": "System Monitor",
+      "keys": [
+        "monitor-cpu",
+        "monitor-logical-processors",
+        "monitor-gpu",
+        "monitor-ram",
+        "monitor-ssd",
+        "monitor-ethernet",
+        "monitor-refresh-seconds",
+        "monitor-big-graph"
+      ]
+    },
+    "timer-behavior": {
+      "type": "section",
+      "title": "Timer",
+      "keys": [
+        "timer-duration-minutes",
+        "pomodoro-focus-minutes",
+        "pomodoro-break-minutes",
+        "pomodoro-long-break-minutes"
+      ]
+    },
+    "visual-basics": {
+      "type": "section",
+      "title": "Notch",
+      "keys": [
+        "notch-border-radius",
+        "expanded-notch-border-radius",
+        "notch-size"
+      ]
+    },
+    "experimental": {
+      "type": "page",
+      "title": "Experimental",
+      "sections": [
+        "experimental-settings"
+      ]
+    },
+    "experimental-settings": {
+      "type": "section",
+      "title": "Experimental",
+      "keys": [
+        "notch-clipboard-enabled",
+        "notch-recording-enabled",
+        "recording-fps"
+      ]
+    }
+  },
+  "previous-shortcut": {
+    "type": "keybinding",
+    "description": "Previous mode (Alt + Left)",
+    "default": "<Alt>Left"
+  },
+  "next-shortcut": {
+    "type": "keybinding",
+    "description": "Next mode (Alt + Right)",
+    "default": "<Alt>Right"
+  },
+  "expand-shortcut": {
+    "type": "keybinding",
+    "description": "Expand or collapse the notch",
+    "default": "Alt_L::Alt_R"
+  },
+  "timer-duration-minutes": {
+    "type": "spinbutton",
+    "description": "Default countdown duration",
+    "default": 5,
+    "min": 1,
+    "max": 600,
+    "step": 1,
+    "units": "minutes"
+  },
+  "pomodoro-focus-minutes": {
+    "type": "spinbutton",
+    "description": "Pomodoro focus interval",
+    "default": 40,
+    "min": 1,
+    "max": 600,
+    "step": 1,
+    "units": "minutes"
+  },
+  "pomodoro-break-minutes": {
+    "type": "spinbutton",
+    "description": "Pomodoro short break",
+    "default": 10,
+    "min": 1,
+    "max": 120,
+    "step": 1,
+    "units": "minutes"
+  },
+  "pomodoro-long-break-minutes": {
+    "type": "spinbutton",
+    "description": "Pomodoro long break",
+    "default": 24,
+    "min": 1,
+    "max": 240,
+    "step": 1,
+    "units": "minutes"
+  },
+  "monitor-cpu": {
+    "type": "switch",
+    "description": "Monitor overall CPU utilization",
+    "default": true
+  },
+  "monitor-gpu": {
+    "type": "switch",
+    "description": "Monitor GPUs",
+    "default": true
+  },
+  "monitor-ram": {
+    "type": "switch",
+    "description": "Monitor RAM",
+    "default": true
+  },
+  "monitor-ssd": {
+    "type": "switch",
+    "description": "Monitor SSD activity",
+    "default": false
+  },
+  "monitor-ethernet": {
+    "type": "switch",
+    "description": "Monitor Ethernet and network interfaces",
+    "default": false
+  },
+  "monitor-refresh-seconds": {
+    "type": "spinbutton",
+    "description": "Monitor refresh interval",
+    "default": 3,
+    "min": 1,
+    "max": 60,
+    "step": 1,
+    "units": "seconds"
+  },
+  "monitor-big-graph": {
+    "type": "switch",
+    "description": "Show a large CPU graph",
+    "default": false
+  },
+  "recording-fps": {
+    "type": "spinbutton",
+    "description": "Recording refresh rate (frames per second)",
+    "default": 30,
+    "min": 10,
+    "max": 60,
+    "step": 5,
+    "units": "FPS"
+  },
+  "monitor-logical-processors": {
+    "type": "switch",
+    "description": "Monitor logical processors",
+    "default": false
+  },
+  "notch-clock-enabled": {
+    "type": "switch",
+    "description": "Enable Calendar notch mode",
+    "default": true
+  },
+  "notch-system-enabled": {
+    "type": "switch",
+    "description": "Enable System notch mode",
+    "default": true
+  },
+  "notch-media-enabled": {
+    "type": "switch",
+    "description": "Enable Media notch mode",
+    "default": true
+  },
+  "notch-timer-enabled": {
+    "type": "switch",
+    "description": "Enable Timer notch mode",
+    "default": true
+  },
+  "notch-monitor-enabled": {
+    "type": "switch",
+    "description": "Enable Monitor notch mode",
+    "default": true
+  },
+  "notch-clipboard-enabled": {
+    "type": "switch",
+    "description": "Enable Clipboard notch mode (EXPERIMENTAL)",
+    "default": false
+  },
+  "notch-recording-enabled": {
+    "type": "switch",
+    "description": "Enable Record notch mode (EXPERIMENTAL)",
+    "default": false
+  },
+  "notch-border-radius": {
+    "type": "spinbutton",
+    "description": "Notch border radius",
+    "default": 7,
+    "min": 0,
+    "max": 32,
+    "step": 1
+  },
+  "expanded-notch-border-radius": {
+    "type": "spinbutton",
+    "description": "Expanded notch border radius",
+    "default": 7,
+    "min": 0,
+    "max": 32,
+    "step": 1
+  },
+  "notch-visibility-behavior": {
+    "type": "combobox",
+    "description": "Notch visibility behavior",
+    "default": "always",
+    "options": {
+      "Always": "always",
+      "Hide in fullscreen": "hide-fullscreen",
+      "Auto hide in fullscreen": "autohide-fullscreen"
+    }
+  },
+  "notch-size": {
+    "type": "spinbutton",
+    "description": "Notch size",
+    "default": 100,
+    "min": 50,
+    "max": 150,
+    "step": 5,
+    "units": "%"
+  }
+}

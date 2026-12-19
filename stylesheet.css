@@ -1,0 +1,663 @@
+.notchmon-notch {
+  color: #f5f5f7;
+  background-color: transparent;
+  border: 0;
+  padding: 0;
+  margin-top: 0;
+}
+
+.notchmon-notch-shape,
+.notchmon-edge-fade {
+  background-color: transparent;
+  border: 0;
+  padding: 0;
+}
+
+.notchmon-notch-fallback {
+  background-color: rgba(3, 4, 7, 0.98);
+  border: 1px solid rgba(220, 228, 245, 0.14);
+  border-top-width: 0;
+  border-radius: 0 0 15px 15px;
+}
+
+.notchmon-content {
+  padding: 0 4px;
+  spacing: 4px;
+  background-color: transparent;
+}
+
+.notchmon-system-monitor-content { spacing: 8px; padding: 6px 0 6px 2px; }
+.notchmon-monitor-tiles { spacing: 6px; }
+.notchmon-monitor-scroll { min-height: 0; }
+.notchmon-monitor-row { spacing: 3px; }
+.notchmon-monitor-tile { min-width: 0; padding: 7px; border-radius: 8px; background-color: rgba(255,255,255,0.07); }
+
+.notchmon-top-row {
+  min-height: 0;
+  spacing: 8px;
+}
+
+.notchmon-expanded .notchmon-content {
+  padding: 2px 0 6px 6px;
+  spacing: 2px;
+}
+
+.notchmon-detail-content { spacing: 4px; }
+.notchmon-recording-active { color: #ff4d5a; font-weight: bold; font-size: 10px; }
+.notchmon-recording-idle { color: rgba(245, 246, 250, 0.9); font-weight: bold; font-size: 10px; }
+.notchmon-recording-preview { max-height: 150px; border-radius: 8px; }
+
+.notchmon-status-columns { spacing: 12px; }
+.notchmon-status-column { spacing: 5px; min-width: 0; }
+.notchmon-status-right { min-width: 44px; max-width: 52px; spacing: 8px; padding-top: 18px; }
+.notchmon-vertical-control { spacing: 0; min-width: 22px; }
+.notchmon-vertical-control-icon { margin-top: 0; }
+
+.notchmon-expanded .notchmon-top-row {
+  min-height: 24px;
+}
+
+.notchmon-media-expanded .notchmon-content,
+.notchmon-media-expanded .notchmon-details {
+  padding: 0;
+  spacing: 0;
+}
+
+.notchmon-page-title {
+  color: rgba(245, 246, 250, 0.52);
+  font-size: 9px;
+  font-weight: bold;
+}
+
+.notchmon-clock {
+  color: #f8f8fa;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.notchmon-timer-bubble {
+  padding: 1px 3px;
+  background-color: transparent;
+}
+
+.notchmon-timer-content {
+  spacing: 1px;
+}
+
+.notchmon-timer-mode-row,
+.notchmon-timer-time-row {
+  spacing: 2px;
+}
+
+.notchmon-timer-mode-button {
+  min-height: 30px;
+  padding: 0 8px;
+  border-radius: 6px;
+  color: rgba(245, 246, 250, 0.65);
+  background-color: rgba(255, 255, 255, 0.055);
+  font-size: 9px;
+}
+
+.notchmon-timer-mode-active {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.17);
+}
+
+.notchmon-timer-adjust,
+.notchmon-timer-action {
+  min-width: 36px;
+  min-height: 32px;
+  padding: 0 8px;
+  border-radius: 6px;
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.1);
+  font-size: 9px;
+}
+
+.notchmon-timer-action {
+  min-width: 60px;
+  min-height: 36px;
+}
+
+.notchmon-timer-time {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.notchmon-compact-info {
+  max-width: none;
+  spacing: 7px;
+  color: rgba(244, 245, 249, 0.9);
+  font-size: 10px;
+  text-align: center;
+}
+
+.notchmon-compact-mode-label {
+  color: rgba(244, 245, 249, 0.9);
+  font-size: 9px;
+  font-weight: bold;
+}
+
+.notchmon-compact-timer {
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.notchmon-mini-icon,
+.notchmon-control-icon {
+  color: rgba(245, 246, 250, 0.88);
+}
+
+.notchmon-xapp-button {
+  padding: 1px 2px;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.notchmon-xapp-button:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+.notchmon-xapp-icon-bin {
+  padding: 0;
+}
+
+.notchmon-details {
+  padding: 0;
+  background-color: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.notchmon-detail-content {
+  spacing: 6px;
+  background-color: transparent;
+}
+
+.notchmon-detail-title {
+  color: #fafafd;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.notchmon-secondary-text {
+  color: rgba(229, 232, 240, 0.68);
+  font-size: 9px;
+}
+
+/* Calendar */
+.notchmon-calendar-row {
+  spacing: 10px;
+}
+
+.notchmon-native-calendar {
+  min-width: 220px;
+  padding: 0 4px;
+  spacing: 1px;
+  color: #f5f5f7;
+}
+
+.notchmon-native-calendar .calendar-day-base {
+  min-width: 25px;
+  min-height: 23px;
+  color: rgba(245, 246, 250, 0.88);
+  border-radius: 7px;
+}
+
+.notchmon-native-calendar .calendar-day-heading {
+  color: rgba(245, 246, 250, 0.46);
+  font-size: 9px;
+}
+
+.notchmon-native-calendar .calendar-month-label {
+  color: #fafafd;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.notchmon-native-calendar .calendar-day-base.calendar-day-top {
+  min-height: 19px;
+}
+
+.notchmon-native-calendar .calendar-today {
+  background-color: rgba(255, 255, 255, 0.19);
+  color: #ffffff;
+  border-radius: 7px;
+}
+
+.notchmon-native-calendar .calendar-day-base:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.notchmon-agenda {
+  min-width: 160px;
+  spacing: 6px;
+  padding: 2px 0;
+}
+
+.notchmon-agenda-title {
+  color: rgba(245, 246, 250, 0.52);
+  font-size: 9px;
+  font-weight: bold;
+}
+
+.notchmon-agenda-scroll {
+  min-height: 170px;
+}
+
+.notchmon-agenda-rows {
+  spacing: 6px;
+}
+
+.notchmon-agenda-event {
+  spacing: 2px;
+  padding: 5px 7px;
+  border-radius: 7px;
+  background-color: rgba(255, 255, 255, 0.07);
+}
+
+.notchmon-agenda-event-past .notchmon-agenda-time {
+  color: rgba(185, 190, 200, 0.48);
+}
+
+.notchmon-agenda-event-past .notchmon-agenda-summary {
+  color: rgba(185, 190, 200, 0.56);
+}
+
+.notchmon-agenda-event-next {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+.notchmon-agenda-time {
+  color: rgba(245, 246, 250, 0.56);
+  font-size: 9px;
+}
+
+.notchmon-agenda-summary,
+.notchmon-agenda-empty {
+  color: rgba(245, 246, 250, 0.88);
+  font-size: 10px;
+}
+
+/* System / Menu */
+.notchmon-user-row {
+  spacing: 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.notchmon-user-info {
+  spacing: 7px;
+}
+
+.notchmon-user-icon {
+  color: rgba(245, 246, 250, 0.9);
+}
+
+.notchmon-user-name {
+  color: #fafafd;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.notchmon-battery-inline {
+  spacing: 4px;
+}
+
+.notchmon-session-actions {
+  spacing: 5px;
+}
+
+.notchmon-session-button {
+  min-height: 22px;
+  padding: 0 7px;
+  color: rgba(245, 246, 250, 0.86);
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.notchmon-session-button:hover {
+  background-color: rgba(255, 255, 255, 0.16);
+}
+
+.notchmon-session-content {
+  spacing: 4px;
+}
+
+.notchmon-session-label {
+  font-size: 9px;
+}
+
+.notchmon-confirm-box {
+  spacing: 6px;
+  padding: 5px 8px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.notchmon-confirm-label {
+  color: #fafafd;
+  font-size: 10px;
+}
+
+.notchmon-confirm-cancel,
+.notchmon-confirm-accept {
+  min-height: 20px;
+  padding: 0 8px;
+  font-size: 9px;
+  border-radius: 6px;
+  color: #ffffff;
+}
+
+.notchmon-confirm-cancel {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.notchmon-confirm-cancel:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+.notchmon-confirm-accept {
+  background-color: rgba(215, 72, 72, 0.72);
+}
+
+.notchmon-confirm-accept:hover {
+  background-color: rgba(235, 82, 82, 0.9);
+}
+
+.notchmon-toggle-grid {
+  spacing: 8px;
+}
+
+.notchmon-toggle-card {
+  min-height: 26px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.075);
+}
+
+.notchmon-toggle-card.notchmon-toggle-on {
+  background-color: rgba(255, 255, 255, 0.16);
+}
+
+.notchmon-toggle-main {
+  padding: 0 6px;
+  min-height: 26px;
+  color: rgba(245, 246, 250, 0.9);
+  border-radius: 8px 0 0 8px;
+  background-color: transparent;
+}
+
+.notchmon-toggle-main:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.notchmon-toggle-chevron {
+  min-width: 20px;
+  min-height: 26px;
+  padding: 0 5px;
+  border-radius: 0 8px 8px 0;
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.notchmon-toggle-chevron:hover,
+.notchmon-chevron-open {
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+.notchmon-toggle-content {
+  spacing: 4px;
+}
+
+.notchmon-toggle-label {
+  font-size: 9px;
+  font-weight: bold;
+}
+
+.notchmon-control-row {
+  spacing: 6px;
+}
+
+.notchmon-icon-button {
+  padding: 2px;
+  border-radius: 5px;
+  background-color: transparent;
+}
+
+.notchmon-icon-button:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.notchmon-control-label {
+  width: 60px;
+  color: rgba(245, 246, 250, 0.84);
+  font-size: 9px;
+}
+
+.notchmon-slider-value {
+  width: 34px;
+  color: rgba(245, 246, 250, 0.65);
+  font-size: 9px;
+  text-align: right;
+}
+
+.notchmon-slider {
+  min-height: 18px;
+  min-width: 90px;
+  -slider-height: 3px;
+  -slider-handle-radius: 6px;
+  -slider-background-color: rgba(255, 255, 255, 0.2);
+  -slider-active-background-color: rgba(255, 255, 255, 0.86);
+  -slider-border-color: rgba(255, 255, 255, 0.14);
+  -slider-active-border-color: rgba(255, 255, 255, 0.28);
+}
+
+.notchmon-control-row-compact { spacing: 1px; }
+.notchmon-control-row-compact .notchmon-control-label { width: 46px; }
+.notchmon-control-row-compact .notchmon-slider { min-width: 0; }
+
+.notchmon-system-section {
+  spacing: 4px;
+  padding: 5px 7px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.045);
+}
+
+.notchmon-mini-action {
+  min-height: 18px;
+  padding: 0 6px;
+  font-size: 8px;
+  border-radius: 5px;
+  color: rgba(245, 246, 250, 0.84);
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.notchmon-mini-action:hover {
+  background-color: rgba(255, 255, 255, 0.16);
+}
+
+.notchmon-list-button {
+  min-height: 23px;
+  padding: 2px 6px;
+  color: rgba(245, 246, 250, 0.88);
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.notchmon-list-button:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+.notchmon-list-button-content {
+  spacing: 6px;
+}
+
+.notchmon-list-label {
+  color: rgba(245, 246, 250, 0.9);
+  font-size: 9px;
+}
+
+.notchmon-list-strength {
+  color: rgba(245, 246, 250, 0.6);
+  font-size: 8px;
+}
+
+.notchmon-xapp-row {
+  spacing: 6px;
+  padding: 3px 7px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.045);
+}
+
+/* Media */
+.notchmon-media-overlay {
+  background-color: transparent;
+}
+
+.notchmon-media-content {
+  padding: 8px 0 8px 6px;
+  spacing: 4px;
+}
+
+.notchmon-media-artwork-region {
+  border-radius: 12px;
+  background-color: transparent;
+}
+
+.notchmon-media-info-column {
+  background-color: transparent;
+}
+
+.notchmon-media-info-content {
+  padding: 14px 10px;
+  spacing: 9px;
+}
+
+.notchmon-media-meta {
+  spacing: 1px;
+}
+
+.notchmon-media-title {
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: bold;
+  text-align: left;
+  text-shadow: 0 0 2px #000, 0 1px 5px rgba(0, 0, 0, 0.98);
+}
+
+.notchmon-media-artist {
+  color: rgba(245, 246, 250, 0.78);
+  font-size: 14px;
+  text-align: left;
+  text-shadow: 0 0 2px #000, 0 1px 5px rgba(0, 0, 0, 0.98);
+}
+
+.notchmon-media-lyrics {
+  max-height: 18px;
+  color: rgba(255, 255, 255, 0.94);
+  font-size: 12px;
+  text-align: left;
+  text-shadow: 0 0 2px #000, 0 1px 5px rgba(0, 0, 0, 0.98);
+}
+
+.notchmon-media-lyrics-preview {
+  max-height: 42px;
+  color: rgba(255, 255, 255, 0.66);
+  font-size: 11px;
+  text-align: left;
+  text-shadow: 0 0 2px #000, 0 1px 5px rgba(0, 0, 0, 0.98);
+}
+
+.notchmon-compact-lyrics {
+  spacing: 1px;
+  max-width: 300px;
+}
+
+.notchmon-mini-artwork {
+  min-width: 18px;
+  min-height: 18px;
+  max-width: 18px;
+  max-height: 18px;
+  border-radius: 5px;
+  background-color: transparent;
+}
+
+.notchmon-compact-media {
+  padding-left: 7px;
+}
+
+.notchmon-compact-lyric-current {
+  color: rgba(255, 255, 255, 0.94);
+  font-size: 9px;
+}
+
+.notchmon-compact-lyric-preview {
+  color: rgba(255, 255, 255, 0.38);
+  font-size: 8px;
+}
+
+.notchmon-media-controls {
+  spacing: 14px;
+}
+
+.notchmon-media-button {
+  min-width: 36px;
+  min-height: 36px;
+  padding: 0 3px;
+  color: #ffffff;
+  border-radius: 7px;
+  background-color: rgba(0, 0, 0, 0.28);
+}
+
+.notchmon-media-button:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+.notchmon-media-timeline {
+  spacing: 6px;
+}
+
+.notchmon-media-time {
+  min-width: 28px;
+  color: rgba(245, 246, 250, 0.84);
+  font-size: 11px;
+  text-align: center;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.75);
+}
+
+.notchmon-media-progress {
+  min-width: 120px;
+  min-height: 14px;
+  -slider-height: 5px;
+  -slider-handle-radius: 7px;
+  -slider-background-color: rgba(255, 255, 255, 0.34);
+  -slider-active-background-color: rgba(255, 255, 255, 0.92);
+  -slider-border-color: rgba(255, 255, 255, 0.16);
+  -slider-active-border-color: rgba(255, 255, 255, 0.24);
+}
+
+.notchmon-power-option {
+  min-width: 0;
+  min-height: 28px;
+  padding: 2px 5px;
+  border-radius: 6px;
+  font-size: 10px;
+  color: rgba(245, 246, 250, 0.84);
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.notchmon-power-option:hover,
+.notchmon-power-option-active {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.19);
+}
+
+.notchmon-power-options {
+  spacing: 5px;
+  padding-top: 3px;
+}
+
+.notchmon-power-option-content { spacing: 4px; }
+.notchmon-power-option-content StLabel { font-size: 8px; }

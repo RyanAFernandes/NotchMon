@@ -1,0 +1,9 @@
+{
+  "uuid": "notchmon@local",
+  "name": "NotchMon",
+  "description": "A dynamic notch for linux mint cinnamon!",
+  "url": "https://github.com/RyanAFernandes/NotchMon",
+  "version": "0.1.0",
+  "cinnamon-version": ["6.6"],
+  "settings-schema": "settings-schema.json"
+}
